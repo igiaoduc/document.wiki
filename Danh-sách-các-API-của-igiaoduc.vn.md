@@ -1,4 +1,4 @@
-|STT|Tên API|Mô tả|Trạng thái|
+|STT|Tên API|Mô tả|Hoàn thành|
 |:-------|:-------|:-----|:-----|
 |1|[GetCat](https://github.com/igiaoduc/document/wiki/API-GetCat)|Lấy Danh sách các Chủ đề|23/06/2020|
 |2|GetClass|Lấy Danh sách các lớp học||
