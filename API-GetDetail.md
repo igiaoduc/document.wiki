@@ -58,6 +58,7 @@ API GetDetail: Lấy nội dung chi tiết bài giảng
 |catid|int|ID loại học liệu|
 |cid|int|ID Lớp|
 |sid|int|ID Môn học|
+|chapterid|int|ID Mảng kiến thức (Chương)|
 |title|string|Tên học liệu (Tiêu đề)|
 |introtext|string|Tóm tắt học liệu|
 |fileimage|string|URL Hình minh họa|
