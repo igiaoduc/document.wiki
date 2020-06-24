@@ -12,7 +12,7 @@
 **Response Parameters**
 |Parameter|Type|Description|
 |:-------|:-------|:-----|
-|data|string|Array data|
+|data|string|JSON data|
 
 **Example Response JSON**
 ```json
