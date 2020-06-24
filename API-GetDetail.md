@@ -43,9 +43,19 @@ API GetDetail: Lấy nội dung chi tiết bài giảng
 |cid|int|ID Lớp|
 |sid|int|ID Môn học|
 |title|string|Tên học liệu (Tiêu đề)|
-|author_name|string|Giáo viên (tác giả)|
+|introtext|string|Tóm tắt học liệu|
+|fileimage|string|URL Hình minh họa|
+|uploadtime|unixtimestamp|Thời gian đăng|
+|updatetime|unixtimestamp|Thời gian cập nhật cuối|
+|user_name|string|Mã Giáo viên (tác giả)|
+|author_name|string|Tên Giáo viên|
 |author_school|string|Tên trường học của tác giả|
-|idprovince|string|ID Tỉnh Thành|
-|iddistrict|string|ID Quận Huyện|
+|idprovince|int|ID Tỉnh Thành|
+|iddistrict|int|ID Quận Huyện|
+|lid|int|ID Gấy phép|
+|view_hits|int|Lượt xem|
+|download_hits|int|Lượt tải về|
+|comment_hits|int|Bình luận (comments về học liệu)|
+|rating_detail|int|Kết quả đánh giá (voted)|
 
 (Các trường dữ liệu khác đang cập nhật)
