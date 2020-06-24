@@ -1,3 +1,10 @@
+Để đăng dữ liệu vào website igiaoduc.vn có thể thực hiện qua API, Bạn cần liên hệ quản trị hệ thống igiaoduc để được cấp apikey và apisecret, chi tiết các thông tin cần có:
+1. Tên website
+2. Domain website chính
+3. Địa chỉ API của website
+4. IP máy chủ gọi API igiaoduc
+5. Thông tin lập trình viên để test API
+
 Thực hiện lệnh POST vào URL https://api.igiaoduc.vn/api.php với đầu vào được mô tả bên dưới, dữ liệu trả về dạng JSON, sử dụng hàm `json_decode` để chuyển thành array và thao tác.
 
 Các tham số bắt buộc
