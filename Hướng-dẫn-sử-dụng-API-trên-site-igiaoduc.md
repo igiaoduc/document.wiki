@@ -5,6 +5,8 @@
 4. IP máy chủ gọi API igiaoduc
 5. Thông tin lập trình viên để test API
 
+# Hướng dẫn sử dụng API trên site igiaoduc
+
 Thực hiện lệnh POST vào URL https://api.igiaoduc.vn/api.php với đầu vào được mô tả bên dưới, dữ liệu trả về dạng JSON, sử dụng hàm `json_decode` để chuyển thành array và thao tác.
 
 Các tham số bắt buộc
