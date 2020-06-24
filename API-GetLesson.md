@@ -68,5 +68,5 @@
 |title|string|Tên học liệu (Tiêu đề)|
 |author_name|string|Giáo viên (tác giả)|
 |author_school|string|Tên trường học của tác giả|
-|idprovince|string|ID Tỉnh Thành|
-|iddistrict|string|ID Quận Huyện|
+|idprovince|int|ID Tỉnh Thành|
+|iddistrict|int|ID Quận Huyện|
