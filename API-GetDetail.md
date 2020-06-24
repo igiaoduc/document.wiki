@@ -12,6 +12,9 @@ API GetDetail: Lấy nội dung chi tiết bài giảng
 **Response Parameters**
 |Parameter|Type|Description|
 |:-------|:-------|:-----|
+|status|string|Nếu thành công thì là success, thất bại (có lỗi) thì là error|
+|code|string|Mã lỗi nếu có|
+|message|string|Thông tin lỗi nếu có|
 |data|string|JSON data|
 
 **Example Response JSON**
