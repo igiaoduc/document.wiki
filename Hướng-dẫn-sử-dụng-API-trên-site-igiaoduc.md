@@ -6,7 +6,7 @@ Các tham số bắt buộc
 [
     'apikey' => '...', // Khóa được cung cấp
     'apisecret' => '...', // Mã bí mật được cung cấp
-    'action' => 'CreatArticle', // Tên API được list bên dưới
+    'action' => 'GetLesson', // Tên API được list bên dưới
     'module' => 'elearning', // Module xử lý, ở đây là elearning, để trống thì là API của hệ thống
 ]
 ```
@@ -47,7 +47,7 @@ $request = [
     // Tham số bắt buộc
     'apikey' => '...',
     'apisecret' => '...',
-    'action' => 'CreatArticle',
+    'action' => 'GetLesson',
     'module' => 'elearning'
 ];
 
