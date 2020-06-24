@@ -1,3 +1,5 @@
+API GetDetail: Lấy nội dung chi tiết bài giảng	
+
 **Request Parameters**
 |Parameter|Type|Description|Required|
 |:-------|:-------|:-----|:-----|
