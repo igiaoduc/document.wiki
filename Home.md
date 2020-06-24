@@ -1,6 +1,6 @@
 # Kịch bản chia sẻ dữ liệu
 1. Khi giáo viên chia sẻ dữ liệu từ site đối tác ví dụ https://elearning.viettel.vn/ (Goi tắt Site đối tác)
-2. Site đối tác gọi API NewLesson của api.igiaoduc.vn để thông báo, site ghi nhận thông tin.
+2. Site đối tác gọi API [NewLesson](https://github.com/igiaoduc/document/wiki/API-NewLesson) của api.igiaoduc.vn để thông báo, site ghi nhận thông tin.
 3. api.igiaoduc.vn sẽ gọi vào API Site đối tác để lấy thêm các dữ liệu khác như file đính kèm, lưu vào hệ thống, sau đó hiển thị cho người duyệt trên igiaoduc.vn
 4. Người duyệt xong sẽ  hiển thị lên website igiaoduc.vn
 
