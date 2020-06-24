@@ -64,7 +64,7 @@
 |did|int|ID học liệu|
 |catid|int|ID loại học liệu|
 |cid|int|ID Lớp|
-|sid|int|ID học liệu|
+|sid|int|ID ID Môn học|
 |title|string|Tên học liệu (Tiêu đề)|
 |author_name|string|Giáo viên (tác giả)|
 |author_school|string|Tên trường học của tác giả|
