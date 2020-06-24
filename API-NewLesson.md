@@ -22,10 +22,6 @@ API NewLesson: Đăng bài giảng mới
 |idprovince|int|ID Tỉnh Thành|
 |iddistrict|int|ID Quận Huyện|
 |lid|int|ID Gấy phép 1: CC-BY; 2: CC-BY-SA; 3: Giấy phép Youtube|
-|view_hits|int|Lượt xem|
-|download_hits|int|Lượt tải về|
-|comment_hits|int|Bình luận (comments về học liệu)|
-|rating_detail|int|Kết quả đánh giá (voted)|
 |linkdirect|string|File tải lên|Required|
 
 **Response Parameters**
