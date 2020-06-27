@@ -9,7 +9,6 @@ UPDATE `nv4_vi_elearning_config` SET config_value='' WHERE `config_name`='filese
 ```
 
 ```
-
 CREATE TABLE nv4_vi_elearning_tmp_files (
   id int(11) unsigned NOT NULL AUTO_INCREMENT,
   session_id varchar(250) NOT NULL DEFAULT '' COMMENT 'Id phiên làm việc, lấy md5 cái nv_check_session',
@@ -26,5 +25,6 @@ CREATE TABLE nv4_vi_elearning_tmp_files (
   KEY userid (userid),
   KEY server_id (server_id)
 ) ENGINE=InnoDB;
+DROP TABLE nv4_vi_elearning_tmp;
 ```
 
