@@ -25,6 +25,33 @@ CREATE TABLE nv4_vi_elearning_tmp_files (
   KEY userid (userid),
   KEY server_id (server_id)
 ) ENGINE=InnoDB;
+
 DROP TABLE nv4_vi_elearning_tmp;
+
+CREATE TABLE nv4_vi_elearning_tmp (
+    id int(11) unsigned NOT NULL AUTO_INCREMENT,
+    userid mediumint(8) unsigned NOT NULL DEFAULT '0' COMMENT 'ID thành viên đăng bài nếu có',
+    file_ids text NULL DEFAULT NULL COMMENT 'ID các file tải lên tạm',
+    catid smallint(5) unsigned NOT NULL DEFAULT '0',
+    class_id smallint(5) unsigned NOT NULL DEFAULT '0',
+    subject_id smallint(5) unsigned NOT NULL DEFAULT '0',
+    license_id smallint(5) unsigned NOT NULL DEFAULT '0',
+    uploadtime int(11) unsigned NOT NULL DEFAULT '0',
+    title varchar(250) NOT NULL DEFAULT '',
+    introtext text NOT NULL,
+    description mediumtext NOT NULL,
+    author_name varchar(100) NOT NULL DEFAULT '',
+    author_email varchar(255) NOT NULL DEFAULT '',
+    author_school varchar(255) NOT NULL DEFAULT '',
+    author_mobile varchar(255) NOT NULL DEFAULT '',
+    author_phone varchar(255) NOT NULL DEFAULT '',
+    author_add varchar(255) NOT NULL DEFAULT '',
+    idprovince int(11) unsigned NOT NULL DEFAULT '0',
+    iddistrict int(11) unsigned NOT NULL DEFAULT '0',
+    idward int(11) unsigned NOT NULL DEFAULT '0',
+    idsite int(11) unsigned NOT NULL DEFAULT '0',
+    fileimage varchar(255) NOT NULL DEFAULT '',
+    PRIMARY KEY (id)
+) ENGINE=InnoDB;
 ```
 
