@@ -53,5 +53,7 @@ CREATE TABLE nv4_vi_elearning_tmp (
     fileimage varchar(255) NOT NULL DEFAULT '',
     PRIMARY KEY (id)
 ) ENGINE=InnoDB;
+
+ALTER TABLE `nv4_vi_elearning_permission` ADD p_approve tinyint(1) unsigned NOT NULL DEFAULT '0' COMMENT 'Quyền duyệt bài' AFTER `p_delete`;
 ```
 
