@@ -4,6 +4,7 @@
 
 ```mysql
 ALTER TABLE `nv4_vi_elearning_tmp_files` ADD submitted tinyint(1) unsigned NOT NULL DEFAULT '0' COMMENT 'Đã gửi bài hay chưa' AFTER `uploadip`;
+ALTER TABLE `nv4_vi_elearning_tmp_files` ADD INDEX `submitted` (`submitted`);
 ```
 
 ### Bổ sung cấu hình, bảng
