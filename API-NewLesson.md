@@ -8,9 +8,9 @@ API NewLesson: Đăng bài giảng mới
 |module|string| "elearning"|Required|
 |action|string| "NewLesson"|Required|
 |catid|int|ID chủ đề|Required|
-|cid|int|ID Lớp|Required|
-|sid|int|ID Môn học|Required|
-|chapterid|int|ID Mảng kiến thức (Chương)|
+|class_id|int|ID Lớp|Required|
+|subject_id|int|ID Môn học|Required|
+|chapter_id|int|ID Mảng kiến thức (Chương)|
 |title|string|Tên học liệu (Tiêu đề)|Required|
 |introtext|string|Tóm tắt học liệu|Required|
 |fileimage|string|URL Hình minh họa|
