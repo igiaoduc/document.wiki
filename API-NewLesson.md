@@ -7,7 +7,7 @@ API NewLesson: Đăng bài giảng mới
 |apisecret|string|Mã bí mật truy cập|Required|
 |module|string| "elearning"|Required|
 |action|string| "NewLesson"|Required|
-|catid|int|ID loại học liệu|Required|
+|catid|int|ID chủ đề|Required|
 |cid|int|ID Lớp|Required|
 |sid|int|ID Môn học|Required|
 |chapterid|int|ID Mảng kiến thức (Chương)|
