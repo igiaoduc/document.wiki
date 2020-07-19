@@ -14,7 +14,6 @@ API NewLesson: Đăng bài giảng mới
 |title|Single Line|Tên học liệu (Tiêu đề)|Required|
 |introtext|Multi Line|Tóm tắt học liệu|Required|
 |description|Rich Text|Nội dung học liệu|
-|fileimage|URL|URL Hình minh họa|
 |license_id|Lookup|ID Gấy phép 1: CC-BY; 2: CC-BY-SA; 3: Giấy phép Youtube|
 |type_id|Lookup|ID Loại học liệu|
 |author_name|Single Line|Tên Giáo viên|Required|
