@@ -8,8 +8,8 @@ API NewLesson: Đăng bài giảng mới
 |module|Single Line| "elearning"|Required|
 |action|Single Line| "NewLesson"|Required|
 |cat_id|Lookup|ID chủ đề|Required|
-|class_id|Lookup|ID Lớp|Required|
-|subject_id|Lookup|ID Môn học|Required|
+|class_id|Lookup|ID Lớp|Required depend on cat type|
+|subject_id|Lookup|ID Môn học|Required depend on cat type|
 |chapter_id|Lookup|ID Mảng kiến thức (Chương)|
 |title|Single Line|Tên học liệu (Tiêu đề)|Required|
 |introtext|Multi Line|Tóm tắt học liệu|Required|
