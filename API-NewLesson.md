@@ -22,7 +22,7 @@ API NewLesson: Đăng bài giảng mới
 |idprovince|int|ID Tỉnh Thành|
 |iddistrict|int|ID Quận Huyện|
 |lid|int|ID Gấy phép 1: CC-BY; 2: CC-BY-SA; 3: Giấy phép Youtube|
-|linkdirect|string|File tải lên|Required|
+|linkdirect|string[]|File tải lên|Required|
 
 **Response Parameters**
 |Parameter|Type|Description|
